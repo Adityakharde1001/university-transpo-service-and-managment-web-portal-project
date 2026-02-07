@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Student Login | Sanjivani Transport</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Main CSS -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <style>
+    /* ===== LOGIN PAGE STYLES ===== */
+    .login-wrapper {
+      min-height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(
+        rgba(122, 30, 30, 0.9),
+        rgba(122, 30, 30, 0.9)
+      );
+    }
+
+    .login-box {
+      background: #fff;
+      padding: 40px;
+      width: 100%;
+      max-width: 420px;
+      border-radius: 8px;
+      box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+      animation: fadeUp 0.8s ease;
+    }
+
+    .login-box h2 {
+      text-align: center;
+      margin-bottom: 25px;
+      color: #7a1e1e;
+    }
+
+    .login-box label {
+      font-weight: 600;
+      margin-top: 15px;
+      display: block;
+    }
+
+    .login-box input {
+      width: 100%;
+      padding: 10px;
+      margin-top: 5px;
+      border-radius: 4px;
+      border: 1px solid #ccc;
+      font-size: 15px;
+    }
+
+    .login-box button {
+      width: 100%;
+      margin-top: 25px;
+      padding: 12px;
+      border: none;
+      border-radius: 4px;
+      background-color: #7a1e1e;
+      color: #fff;
+      font-size: 16px;
+      cursor: pointer;
+    }
+
+    .login-box button:hover {
+      background-color: #5e1616;
+    }
+
+    .login-note {
+      margin-top: 15px;
+      text-align: center;
+      font-size: 14px;
+      color: #555;
+    }
+
+    @keyframes fadeUp {
+      from {
+        opacity: 0;
+        transform: translateY(25px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="login-wrapper">
+    <div class="login-box">
+      <h2>Student Login</h2>
+
+      <form id="loginForm">
+        <label>ERP ID or Student Email</label>
+        <input type="text" id="loginId" placeholder="Enter ERP ID or Email" required>
+
+        <label>Password</label>
+        <input type="password" id="password" placeholder="Enter Password" required>
+
+        <button type="submit">Proceed</button>
+      </form>
+
+      <div class="login-note">
+        Use your official Sanjivani ERP credentials
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // Basic front-end login validation (UI only)
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+      e.preventDefault();
+
+      const loginId = document.getElementById("loginId").value;
+      const password = document.getElementById("password").value;
+
+      if (!loginId || !password) {
+        alert("Please fill all fields.");
+        return;
+      }
+
+      // Temporary logic (for UI testing only)
+      alert("Login submitted successfully (Authentication coming next)");
+    });
+  </script>
+
+</body>
+</html>

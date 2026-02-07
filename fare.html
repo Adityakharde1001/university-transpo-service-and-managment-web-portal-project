@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fare Calculator</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container header-content">
+    <div class="logo">SANJIVANI</div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="routes.html">Routes</a>
+      <a href="fare.html">Fare</a>
+    </nav>
+  </div>
+</header>
+
+<section class="routes">
+  <div class="container">
+    <h2 class="section-title">Fare Calculator</h2>
+
+    <div class="complaint-form">
+
+      <label>Select Route</label>
+      <select id="routeSelect">
+        <option value="">-- Select Route --</option>
+        <option value="BUS-12">BUS-12 (Kopargaon)</option>
+        <option value="BUS-05">BUS-05 (Rahata)</option>
+        <option value="BUS-18">BUS-18 (Shirdi)</option>
+      </select>
+
+      <label>Boarding Village</label>
+      <input type="text" id="villageInput" placeholder="Enter your village">
+
+      <button class="btn btn-primary" onclick="calculateFare()">
+        Calculate Fare
+      </button>
+
+      <div id="fareResult" style="margin-top:20px;font-weight:600;"></div>
+
+    </div>
+  </div>
+</section>
+
+<footer class="footer">
+  <div class="container">
+    © Sanjivani Group of Education — Transportation Department
+  </div>
+</footer>
+
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/fare.js"></script>
+
+</body>
+</html>

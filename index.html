@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Sanjivani Transportation Services</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Main stylesheet -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Simple animation styles -->
+  <style>
+    /* Fade + slide animation */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      animation: fadeUp 1s ease forwards;
+    }
+
+    @keyframes fadeUp {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .delay-1 { animation-delay: 0.3s; }
+    .delay-2 { animation-delay: 0.6s; }
+    .delay-3 { animation-delay: 0.9s; }
+  </style>
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+<img src="logo.png" alt="Sanjivani University Logo">
+  <span>SANJIVANI GROUP OF INSTITUTES
+  </span>
+</div>
+
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="routes.html">Routes & Timings</a>
+        <a href="drivers.html">Drivers</a>
+        <a href="complaints.html">Complaints</a>
+        <a href="fare.html">Fare</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= HERO SECTION ================= -->
+<section class="hero">
+  <div class="hero-content">
+    <h1>Sanjivani Transportation Services</h1>
+    <p>Safe • Reliable • Timely transport for students and staff</p>
+
+    <div class="hero-buttons">
+      <a href="routes.html" class="btn btn-primary">View Routes</a>
+      <a href="complaints.html" class="btn btn-outline">Raise Complaint</a>
+    </div>
+  </div>
+</section>
+
+
+
+  <!-- ================= ROUTES & TIMINGS ================= -->
+  <section class="routes">
+    <div class="container">
+      <h2 class="section-title fade-up">Bus Routes & Timings</h2>
+
+      <!-- Route Card -->
+      <div class="route-card fade-up delay-1">
+        <div class="route-header">
+          <span class="bus-code">BUS-12</span>
+          <span class="bus-plate">MH-17-AB-1234</span>
+        </div>
+
+        <div class="route-path">
+          <strong>Kopargaon</strong>
+          <span>→ Kolpewadi → Rahata → Shirdi →</span>
+          <strong>Sanjivani Campus</strong>
+        </div>
+
+        <div class="route-timings">
+          <div>
+            <h4>Morning</h4>
+            <p>06:30 AM – 08:15 AM</p>
+          </div>
+          <div>
+            <h4>Evening</h4>
+            <p>05:30 PM – 07:15 PM</p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Route Card -->
+      <div class="route-card fade-up delay-2">
+        <div class="route-header">
+          <span class="bus-code">BUS-05</span>
+          <span class="bus-plate">MH-17-CD-5678</span>
+        </div>
+
+        <div class="route-path">
+          <strong>Rahata</strong>
+          <span>→ Loni → Nighoj → Belapur →</span>
+          <strong>Sanjivani Campus</strong>
+        </div>
+
+        <div class="route-timings">
+          <div>
+            <h4>Morning</h4>
+            <p>06:10 AM – 07:55 AM</p>
+          </div>
+          <div>
+            <h4>Evening</h4>
+            <p>05:40 PM – 07:20 PM</p>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© Sanjivani Group of Education — Transportation Department</p>
+    </div>
+  </footer>
+
+  <!-- Firebase -->
+  <script type="module" src="js/firebase.js"></script>
+
+</body>
+</html>
+

@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Complaints & Inquiry</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <!-- ================= HEADER ================= -->
+  <header class="header">
+    <div class="container header-content">
+      <div class="logo">
+        <span>SANJIVANI</span>
+      </div>
+
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="routes.html">Routes & Timings</a>
+        <a href="drivers.html">Drivers</a>
+        <a href="complaints.html">Complaints</a>
+        <a href="fare.html">Fare</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ================= COMPLAINT FORM ================= -->
+  <section class="routes">
+    <div class="container">
+      <h2 class="section-title">Complaints & Inquiry</h2>
+
+      < class="complaint-form" id="complaintForm">
+
+        <form class="complaint-form" id="complaintForm">
+
+  <label>Full Name (Optional)</label>
+  <input type="text" id="name" placeholder="Enter your name">
+
+  <label>Select Bus / Route</label>
+  <select id="route">
+    <option value="">-- Select Bus / Route --</option>
+    <option value="BUS-12">BUS-12 (Kopargaon)</option>
+    <option value="BUS-05">BUS-05 (Rahata)</option>
+    <option value="BUS-18">BUS-18 (Shirdi)</option>
+  </select>
+
+  <label>Complaint Category</label>
+  <select id="category">
+    <option value="">-- Select Category --</option>
+    <option value="Late Arrival">Late Arrival</option>
+    <option value="Driver Behavior">Driver Behavior</option>
+    <option value="Route Issue">Route Issue</option>
+    <option value="Overcrowding">Overcrowding</option>
+    <option value="Suggestion">Suggestion / Appreciation</option>
+  </select>
+
+  <label>Message</label>
+  <textarea id="message" rows="5" placeholder="Write your complaint or inquiry here..."></textarea>
+
+  <button type="submit" class="btn btn-primary">Submit</button>
+
+</form>
+
+      
+
+    </div>
+  </section>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer">
+    <div class="container">
+      <p>© Sanjivani Group of Education — Transportation Department</p>
+    </div>
+  </footer>
+<script type="module" src="js/firebase.js"></script>
+<script type="module" src="js/complaints.js"></script>
+
+</body>
+</html>
